@@ -1,0 +1,28 @@
+{
+  "name": "ativavaliativa-senhordosaneis",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PedrohBrito/AtivAvaliativa-SenhorDosAneis.git"
+  },
+  "keywords": [
+    "node"
+  ],
+  "author": "Pedro",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/PedrohBrito/AtivAvaliativa-SenhorDosAneis/issues"
+  },
+  "homepage": "https://github.com/PedrohBrito/AtivAvaliativa-SenhorDosAneis#readme",
+  "description": "Atividade Avaliativa",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
